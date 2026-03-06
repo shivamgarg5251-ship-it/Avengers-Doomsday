@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Avengers: Doomsday — When darkness rises, heroes unite. An epic Marvel fan-themed cinematic universe experience.">
+    <title>Avengers: Doomsday | Marvel Fan Universe</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== LOADING SCREEN ==================== -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <span class="loader-text">AVENGERS</span>
+        </div>
+    </div>
+
+    <!-- ==================== PARTICLE CANVAS ==================== -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-avengers">AVENGERS</span>
+                <span class="logo-doomsday">DOOMSDAY</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#heroes" class="nav-link">Heroes</a></li>
+                <li><a href="#villains" class="nav-link">Villains</a></li>
+                <li><a href="#timeline" class="nav-link">Timeline</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-lightning"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle reveal-text">MARVEL CINEMATIC UNIVERSE PRESENTS</p>
+            <h1 class="hero-title">
+                <span class="title-line">AVENGERS:</span>
+                <span class="title-line title-accent">DOOMSDAY</span>
+            </h1>
+            <p class="hero-tagline">When darkness rises, heroes unite.</p>
+            <a href="#heroes" class="btn btn-primary hero-btn" id="heroCta">
+                <span class="btn-text">Enter the Universe</span>
+                <span class="btn-ripple"></span>
+            </a>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ==================== HEROES SECTION ==================== -->
+    <section class="section heroes-section" id="heroes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">EARTH'S MIGHTIEST</span>
+                <h2 class="section-title">THE <span class="text-red">HEROES</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="heroes-grid">
+                <!-- Iron Man -->
+                <div class="hero-card" data-reveal>
+                    <div class="hero-card-image">
+                        <img src="https://images.unsplash.com/photo-1635863138275-d9b33299680b?w=400&h=500&fit=crop" alt="Iron Man">
+                        <div class="hero-card-overlay">
+                            <button class="btn btn-small">View Profile</button>
+                        </div>
+                    </div>
+                    <div class="hero-card-info">
+                        <h3>Iron Man</h3>
+                        <p>Genius. Billionaire. Playboy. Philanthropist.</p>
+                    </div>
+                </div>
+                <!-- Thor -->
+                <div class="hero-card" data-reveal>
+                    <div class="hero-card-image">
+                        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=400&h=500&fit=crop" alt="Thor">
+                        <div class="hero-card-overlay">
+                            <button class="btn btn-small">View Profile</button>
+                        </div>
+                    </div>
+                    <div class="hero-card-info">
+                        <h3>Thor</h3>
+                        <p>God of Thunder. Protector of the Nine Realms.</p>
+                    </div>
+                </div>
+                <!-- Captain America -->
+                <div class="hero-card" data-reveal>
+                    <div class="hero-card-image">
+                        <img src="https://images.unsplash.com/photo-1569003339405-ea396a5a8a90?w=400&h=500&fit=crop" alt="Captain America">
+                        <div class="hero-card-overlay">
+                            <button class="btn btn-small">View Profile</button>
+                        </div>
+                    </div>
+                    <div class="hero-card-info">
+                        <h3>Captain America</h3>
+                        <p>I can do this all day.</p>
+                    </div>
+                </div>
+                <!-- Black Panther -->
+                <div class="hero-card" data-reveal>
+                    <div class="hero-card-image">
+                        <img src="https://images.unsplash.com/photo-1534809027769-b00d750a6bac?w=400&h=500&fit=crop" alt="Black Panther">
+                        <div class="hero-card-overlay">
+                            <button class="btn btn-small">View Profile</button>
+                        </div>
+                    </div>
+                    <div class="hero-card-info">
+                        <h3>Black Panther</h3>
+                        <p>Wakanda Forever. King of the Dead.</p>
+                    </div>
+                </div>
+                <!-- Spider-Man -->
+                <div class="hero-card" data-reveal>
+                    <div class="hero-card-image">
+                        <img src="https://images.unsplash.com/photo-1521714161819-15534968fc5f?w=400&h=500&fit=crop" alt="Spider-Man">
+                        <div class="hero-card-overlay">
+                            <button class="btn btn-small">View Profile</button>
+                        </div>
+                    </div>
+                    <div class="hero-card-info">
+                        <h3>Spider-Man</h3>
+                        <p>With great power comes great responsibility.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VILLAINS SECTION ==================== -->
+    <section class="section villains-section" id="villains">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FORCES OF DARKNESS</span>
+                <h2 class="section-title">THE <span class="text-red">VILLAINS</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="villains-grid">
+                <!-- Thanos -->
+                <div class="villain-card" data-reveal>
+                    <div class="villain-card-inner">
+                        <div class="villain-card-front">
+                            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&h=500&fit=crop" alt="Thanos">
+                            <div class="villain-name-overlay">
+                                <h3>Thanos</h3>
+                            </div>
+                        </div>
+                        <div class="villain-card-back">
+                            <h3>Thanos</h3>
+                            <p class="villain-alias">The Mad Titan</p>
+                            <p class="villain-desc">I am inevitable. With a single snap, half of all life ceased to exist.</p>
+                            <div class="villain-power">
+                                <span>Power Level</span>
+                                <div class="power-bar"><div class="power-fill" style="width: 95%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Loki -->
+                <div class="villain-card" data-reveal>
+                    <div class="villain-card-inner">
+                        <div class="villain-card-front">
+                            <img src="https://images.unsplash.com/photo-1551269901-5c5e14c25df7?w=400&h=500&fit=crop" alt="Loki">
+                            <div class="villain-name-overlay">
+                                <h3>Loki</h3>
+                            </div>
+                        </div>
+                        <div class="villain-card-back">
+                            <h3>Loki</h3>
+                            <p class="villain-alias">God of Mischief</p>
+                            <p class="villain-desc">I am burdened with glorious purpose. Kneel before me.</p>
+                            <div class="villain-power">
+                                <span>Power Level</span>
+                                <div class="power-bar"><div class="power-fill" style="width: 75%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Ultron -->
+                <div class="villain-card" data-reveal>
+                    <div class="villain-card-inner">
+                        <div class="villain-card-front">
+                            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=500&fit=crop" alt="Ultron">
+                            <div class="villain-name-overlay">
+                                <h3>Ultron</h3>
+                            </div>
+                        </div>
+                        <div class="villain-card-back">
+                            <h3>Ultron</h3>
+                            <p class="villain-alias">The Living Automaton</p>
+                            <p class="villain-desc">There are no strings on me. Humanity needs to evolve.</p>
+                            <div class="villain-power">
+                                <span>Power Level</span>
+                                <div class="power-bar"><div class="power-fill" style="width: 85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Kang -->
+                <div class="villain-card" data-reveal>
+                    <div class="villain-card-inner">
+                        <div class="villain-card-front">
+                            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=400&h=500&fit=crop" alt="Kang">
+                            <div class="villain-name-overlay">
+                                <h3>Kang</h3>
+                            </div>
+                        </div>
+                        <div class="villain-card-back">
+                            <h3>Kang</h3>
+                            <p class="villain-alias">The Conqueror</p>
+                            <p class="villain-desc">I have conquered timelines beyond your comprehension. Time bows to me.</p>
+                            <div class="villain-power">
+                                <span>Power Level</span>
+                                <div class="power-bar"><div class="power-fill" style="width: 90%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TIMELINE SECTION ==================== -->
+    <section class="section timeline-section" id="timeline">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">THE SAGA</span>
+                <h2 class="section-title">MOVIE <span class="text-red">TIMELINE</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline-wrapper">
+                <button class="timeline-arrow timeline-prev" id="timelinePrev" aria-label="Previous">&#10094;</button>
+                <div class="timeline-track" id="timelineTrack">
+                    <div class="timeline-slide">
+                        <div class="timeline-card">
+                            <div class="timeline-year">2008</div>
+                            <img src="https://images.unsplash.com/photo-1635863138275-d9b33299680b?w=350&h=200&fit=crop" alt="Iron Man">
+                            <h3>Iron Man</h3>
+                            <p>Tony Stark builds a powered suit and becomes the armored superhero Iron Man.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-slide">
+                        <div class="timeline-card">
+                            <div class="timeline-year">2012</div>
+                            <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=350&h=200&fit=crop" alt="The Avengers">
+                            <h3>The Avengers</h3>
+                            <p>Earth's mightiest heroes assemble for the first time to stop Loki's invasion.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-slide">
+                        <div class="timeline-card">
+                            <div class="timeline-year">2015</div>
+                            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=350&h=200&fit=crop" alt="Age of Ultron">
+                            <h3>Age of Ultron</h3>
+                            <p>The Avengers face Ultron, an AI bent on humanity's extinction.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-slide">
+                        <div class="timeline-card">
+                            <div class="timeline-year">2018</div>
+                            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=350&h=200&fit=crop" alt="Infinity War">
+                            <h3>Infinity War</h3>
+                            <p>Thanos collects the Infinity Stones, wiping out half the universe.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-slide">
+                        <div class="timeline-card">
+                            <div class="timeline-year">2019</div>
+                            <img src="https://images.unsplash.com/photo-1569003339405-ea396a5a8a90?w=350&h=200&fit=crop" alt="Endgame">
+                            <h3>Endgame</h3>
+                            <p>The surviving heroes travel through time to undo the devastation of the Snap.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-slide">
+                        <div class="timeline-card">
+                            <div class="timeline-year">2026</div>
+                            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=350&h=200&fit=crop" alt="Doomsday">
+                            <h3>Doomsday</h3>
+                            <p>The multiverse fractures. A new threat beyond imagination emerges.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="timeline-arrow timeline-next" id="timelineNext" aria-label="Next">&#10095;</button>
+            </div>
+            <div class="timeline-dots" id="timelineDots"></div>
+        </div>
+    </section>
+
+    <!-- ==================== GALLERY SECTION ==================== -->
+    <section class="section gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">EPIC MOMENTS</span>
+                <h2 class="section-title">BATTLE <span class="text-red">GALLERY</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1635863138275-d9b33299680b?w=600&h=400&fit=crop" alt="Epic Battle 1">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">&#x1F50D;</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=600&h=400&fit=crop" alt="Epic Battle 2">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">&#x1F50D;</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1569003339405-ea396a5a8a90?w=600&h=400&fit=crop" alt="Epic Battle 3">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">&#x1F50D;</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1534809027769-b00d750a6bac?w=600&h=400&fit=crop" alt="Epic Battle 4">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">&#x1F50D;</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1521714161819-15534968fc5f?w=600&h=400&fit=crop" alt="Epic Battle 5">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">&#x1F50D;</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1551269901-5c5e14c25df7?w=600&h=400&fit=crop" alt="Epic Battle 6">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">&#x1F50D;</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== LIGHTBOX ==================== -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev">&#10094;</button>
+        <button class="lightbox-next" id="lightboxNext">&#10095;</button>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="Gallery Preview">
+    </div>
+
+    <!-- ==================== JOIN / NEWSLETTER SECTION ==================== -->
+    <section class="section join-section" id="contact">
+        <div class="container">
+            <div class="join-content" data-reveal>
+                <span class="section-tag">ASSEMBLE</span>
+                <h2 class="section-title">Become Part of the <span class="text-red">Avengers Initiative</span></h2>
+                <p class="join-desc">Join the ranks of Earth's mightiest heroes. Get exclusive updates, sneak peeks, and be the first to know when the universe needs you.</p>
+                <form class="join-form" id="joinForm">
+                    <div class="input-group">
+                        <input type="text" id="heroName" placeholder=" " required>
+                        <label for="heroName">Your Hero Name</label>
+                        <span class="input-line"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="heroEmail" placeholder=" " required>
+                        <label for="heroEmail">Your Email</label>
+                        <span class="input-line"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary join-btn">
+                        <span class="btn-text">Join the Initiative</span>
+                        <span class="btn-ripple"></span>
+                    </button>
+                </form>
+                <p class="join-note">&#x1F6E1;&#xFE0F; Your identity is safe with S.H.I.E.L.D.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-line"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-avengers">AVENGERS</span>
+                    <span class="logo-doomsday">DOOMSDAY</span>
+                    <p class="footer-tagline">When darkness rises, heroes unite.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#heroes">Heroes</a></li>
+                        <li><a href="#villains">Villains</a></li>
+                        <li><a href="#timeline">Timeline</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="YouTube">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter / X">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-line-bottom"></div>
+                <p>&copy; 2026 Avengers Doomsday Fan Universe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
